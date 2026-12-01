@@ -3,7 +3,7 @@ backend-title: "BFS "
 title: Berufsfachschule Glas und Schmuck
 header: Altes Handwerk, neue Gestaltung
 grafikund: Schmuck
-order: "452"
+order: "600"
 category: Marke
 category2: keine
 client: Staatliche Berufsfachschule Glas und Schmuck Kaufbeuren-Neugablonz
