@@ -24,26 +24,9 @@ erikamacht: "Ein Erscheinungsbild, das sich aus typischen Elementen des
   Leitsystem und die Website bis hin zu Merchandise, Redepult und Sitzkissen. So
   zieht sich ein spielerischer roter Faden durch das ganze Haus."
 content:
-  - type: coverimageobject
-    alttext: Bild
-    coverimage: erika_heimatwerk_1_titel.png
   - type: doubleimageobject
     alttext1: Bild
     alttext2: Bild
-    doubleimage1: erika_heimatwerk_2.png
-    doubleimage2: erika_heimatwerk_3.png
-  - type: coverimageobject
-    alttext: Bild
-    coverimage: erika_heimatwerk_4.gif
-  - type: coverimageobject
-    alttext: Bild
-    coverimage: erika_heimatwerk_5.jpg
-  - type: doubleimageobject
-    alttext1: Bild
-    alttext2: Bild
-    doubleimage1: erika_heimatwerk_6.jpg
-    doubleimage2: erika_heimatwerk_7.gif
-  - type: coverimageobject
-    alttext: Bild
-    coverimage: erika_heimatwerk_8.gif
+    doubleimage1: 2.jpg
+    doubleimage2: 3.jpg
 ---
