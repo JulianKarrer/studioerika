@@ -39,4 +39,11 @@ content:
       mp4filevv1: 4.mp4
     video-video-2:
       mp4filevv2: alteschule_bildmarke_animation.mp4
+  - type: image-video
+    image-video-left: true
+    image-video-imageobject:
+      alttext: Bild
+      image-video-image: alte_schule_bühl_17072026©patrickdunst_007_9869.jpg
+    image-video-mp4fileobject:
+      image-video-mp4file: alteschuleweb.mp4
 ---
