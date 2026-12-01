@@ -39,7 +39,7 @@ content:
     coverimage: alte_schule_bühl_17072026©patrickdunst_191_1129.jpg
   - type: video-video
     video-video-1:
-      mp4filevv1: marke2.mp4
+      mp4filevv1: neu2.mp4
     video-video-2:
       mp4filevv2: alteschule_bildmarke_animation.mp4
   - type: image-video
@@ -59,4 +59,11 @@ content:
     alttext2: Bild
     doubleimage2: alte_schule_bühl_17072026©patrickdunst_066_0187.jpg
     doubleimage1: alte_schule_bühl_17072026©patrickdunst_085_0331.jpg
+  - type: image-video
+    image-video-left: true
+    image-video-imageobject:
+      alttext: Bild
+      image-video-image: alte_schule_bühl_19072026©patrickdunst_194_2931.jpg
+    image-video-mp4fileobject:
+      image-video-mp4file: 261130_alteschule_repro_sticker.mp4
 ---
