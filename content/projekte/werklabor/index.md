@@ -25,4 +25,24 @@ content:
   - type: coverimageobject
     alttext: Bild
     coverimage: museum-ulm_fertigstellung-gewerbebank_mai-2026_matthias-schmiedel-31-.jpg
+  - type: coverimageobject
+    alttext: Bild
+    coverimage: postkarten.jpg
+  - type: doubleimageobject
+    alttext1: Bild
+    alttext2: Bild
+    doubleimage1: img_1286-2.jpg
+    doubleimage2: img_1286-4.jpg
+  - type: mp4fileobject
+    mp4file: wl1.mp4
+  - type: doubleimageobject
+    alttext1: Bild
+    alttext2: Bild
+    doubleimage1: 251020_museumulm_werklabor_insta_beitrag_1.png
+    doubleimage2: 251020_museumulm_werklabor_insta_beitrag_3.png
+  - type: doubleimageobject
+    alttext1: Bild
+    alttext2: Bild
+    doubleimage1: 251020_museumulm_werklabor_insta_beitrag_4.png
+    doubleimage2: 251020_museumulm_werklabor_insta_beitrag_2.png
 ---
