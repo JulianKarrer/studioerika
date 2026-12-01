@@ -1,7 +1,7 @@
 ---
 backend-title: werklabor
 title: werklabor
-header: werklabor – tun und träumen
+header: werklabor – formen und forschen
 grafikund: tun
 order: "209"
 category: Marke
