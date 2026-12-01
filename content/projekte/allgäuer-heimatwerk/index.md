@@ -7,7 +7,7 @@ order: "310"
 category: Marke
 category2: Raum
 client: "Alte Schule Bühl e.G. "
-thumbnail: alte_schule_bühl_17072026©patrickdunst_052_0079.jpg
+thumbnail: kep_titelbild.jpg
 thumbhovercolour: "#202020"
 bigthumbnail: true
 werwaswieso: Die Alte Schule in Bühl stand vor einigen Jahren vor dem Abriss.
