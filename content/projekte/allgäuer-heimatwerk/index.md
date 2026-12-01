@@ -29,4 +29,14 @@ content:
     alttext2: Bild
     doubleimage1: 2.jpg
     doubleimage2: 3.jpg
+  - type: doubleimageobject
+    alttext1: Bild
+    alttext2: Bild
+    doubleimage1: alte_schule_bühl_17072026©patrickdunst_006_9865.jpg
+    doubleimage2: alte_schule_bühl_19072026©patrickdunst_033_1686.jpg
+  - type: video-video
+    video-video-1:
+      mp4filevv1: 4.mp4
+    video-video-2:
+      mp4filevv2: alteschule_bildmarke_animation.mp4
 ---
