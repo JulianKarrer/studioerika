@@ -22,6 +22,8 @@ erikamacht: Ein flexibles Erscheinungsbild, das so vielfältig ist wie das
   räumlich erlebbar. Eine Gestaltung, die sich immer wieder verändern, erweitern
   und neu zusammensetzen lässt – ganz wie die Ideen, die im werklabor entstehen.
 content:
+  - type: mp4fileobject
+    mp4file: wl1.mp4
   - type: coverimageobject
     alttext: Bild
     coverimage: museum-ulm_fertigstellung-gewerbebank_mai-2026_matthias-schmiedel-31-.jpg
@@ -33,8 +35,6 @@ content:
     alttext2: Bild
     doubleimage1: img_1286-2.jpg
     doubleimage2: img_1286-4.jpg
-  - type: mp4fileobject
-    mp4file: wl1.mp4
   - type: doubleimageobject
     alttext1: Bild
     alttext2: Bild
