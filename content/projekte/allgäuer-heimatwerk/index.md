@@ -39,9 +39,9 @@ content:
     coverimage: alte_schule_bühl_17072026©patrickdunst_191_1129.jpg
   - type: video-video
     video-video-1:
-      mp4filevv1: testneu2.mp4
+      mp4filevv1: alteschule_bildmarke_animation.mp4
     video-video-2:
-      mp4filevv2: alteschule_bildmarke_animation.mp4
+      mp4filevv2: testneu2.mp4
   - type: image-video
     image-video-left: true
     image-video-imageobject:
