@@ -50,4 +50,11 @@ content:
   - type: coverimageobject
     alttext: Raumansicht Küste der Kostbarkeiten
     coverimage: aldi4821.jpg
+  - type: image-video
+    image-video-left: true
+    image-video-imageobject:
+      alttext: Interaktion in der Küste der Kostbarkeiten
+      image-video-image: aldi4941.jpg
+    image-video-mp4fileobject:
+      image-video-mp4file: wortschatz.mp4
 ---
