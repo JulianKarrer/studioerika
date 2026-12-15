@@ -93,4 +93,9 @@ content:
     alttext2: Malstation
     doubleimage1: schlosswunderstein_malstation.jpg
     doubleimage2: malstation.jpg
+  - type: doubleimageobject
+    alttext1: Balenciaga Sneaker als Exponat
+    alttext2: Betrachten von Exponaten
+    doubleimage1: aldi7543.jpg
+    doubleimage2: aldi6923.jpg
 ---
