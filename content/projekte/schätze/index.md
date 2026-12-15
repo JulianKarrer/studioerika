@@ -73,4 +73,14 @@ content:
     alttext2: Einkaufen in Tauschlingen
     doubleimage1: tauschlingenwerbung.jpg
     doubleimage2: einkaufenintauschlingen.jpg
+  - type: image-video
+    image-video-left: false
+    image-video-imageobject:
+      alttext: Kassieren in Tauschlingen
+      image-video-image: aldi7174.jpg
+    image-video-mp4fileobject:
+      image-video-mp4file: 09_videokasse.mp4
+  - type: coverimageobject
+    alttext: Raumansicht Schloss Wunderstein
+    coverimage: schlosswunderstein.jpg
 ---
