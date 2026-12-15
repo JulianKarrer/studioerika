@@ -27,11 +27,7 @@ erikamacht: "Von den ersten Ideen bis zu den fertigen Mitmachangeboten – Erika
 content:
   - type: youtubelink
     url: <iframe width="560" height="315"
-      src="https://www.youtube.com/embed/FrbgcsEn4_c?si=xgbaLNziS2bcojzP"
-      title="YouTube video player" frameborder="0" allow="accelerometer;
-      autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;
-      web-share" referrerpolicy="strict-origin-when-cross-origin"
-      allowfullscreen></iframe>
+      src="https://www.youtube.com/embed/FrbgcsEn4_c" allowfullscreen></iframe>
   - type: coverimageobject
     alttext: Introtext mit Maskottchen Goldstück
     coverimage: 261102_schaetze059.jpg
