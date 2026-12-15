@@ -35,4 +35,7 @@ content:
       image-video-image: diorama.jpg
     image-video-mp4fileobject:
       image-video-mp4file: diorama.mp4
+  - type: coverimageobject
+    alttext: Raumansicht Ausstellung
+    coverimage: 261102_schaetze044.jpg
 ---
