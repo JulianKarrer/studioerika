@@ -63,7 +63,7 @@ const smallHeader = {
 }
 
 const roundButton = {
-  position:"absolute",
+  position: "absolute",
   color: "#141414",
   background: "#f5f4f0",
   transition: "color 700ms ease-in-out 0s",
@@ -84,23 +84,23 @@ const infoButton = {
   top: "calc(100vh - 120px)",
 }
 
-const RoundButton = ({content, collapsed, setCollapsed, style}) => {
-  return <button 
-    onClick={() => setCollapsed(!collapsed)} 
-      style={{...roundButton, color: collapsed?"#141414":"#f5f4f0", background: collapsed?"#f5f4f0":"#141414", ...style}}>
+const RoundButton = ({ content, collapsed, setCollapsed, style }) => {
+  return <button
+    onClick={() => setCollapsed(!collapsed)}
+    style={{ ...roundButton, color: collapsed ? "#141414" : "#f5f4f0", background: collapsed ? "#f5f4f0" : "#141414", ...style }}>
     {content}
   </button>
 }
 
 const GridContainerStyle = {
-  display:"grid",
+  display: "grid",
   gridTemplateColumns: "1fr 1fr 1fr 1fr",
   gridGap: "20px",
   marginBottom: "100px",
 }
 
 const GridContainerMobileStyle = {
-  display:"grid",
+  display: "grid",
   gridTemplateColumns: "1fr 1fr",
   gridGap: "20px",
   marginBottom: "100px",
@@ -131,9 +131,9 @@ const TitlesContainerStyle = {
   display: "flex",
   flexDirection: "column",
   position: "absolute",
-  top:"0",
-  left:"0",
-  width:"100%",
+  top: "0",
+  left: "0",
+  width: "100%",
   height: "100%",
   alignItems: "center",
   justifyContent: "center",
@@ -141,52 +141,52 @@ const TitlesContainerStyle = {
   transition: "linear 100ms opacity",
   zIndex: "2",
 }
-const GridElement = ({node, isMobile, slug}) => {
+const GridElement = ({ node, isMobile, slug }) => {
   const [hovered, setHovered] = useState(false)
   return <>
-      {node.thumbnail&&<div style={GridEntryStyle} 
-        onPointerOver={()=>{setHovered(true)}}
-        onPointerOut={()=>{setHovered(false)}}>
-        <Link to={slug}>
-          {!isMobile&&
-            <div style={{...TitlesContainerStyle, opacity: hovered?1:0}}>
-              <span style={{...GridTitleStyle, color: node.thumbhovercolour}}>{node.title}</span>
-            </div>
-          }
-          {node.thumbnail.childImageSharp&&
-            <GatsbyImage image={getImage(node.thumbnail.childImageSharp)} alt={node.title} />
-          }{!node.thumbnail.childImageSharp&&
-            <img style={{width: "100%"}} src={node.thumbnail.publicURL} alt={node.title} />
-          }
-        </Link>
-      {isMobile&&
+    {node.thumbnail && <div style={GridEntryStyle}
+      onPointerOver={() => { setHovered(true) }}
+      onPointerOut={() => { setHovered(false) }}>
+      <Link to={slug}>
+        {!isMobile &&
+          <div style={{ ...TitlesContainerStyle, opacity: hovered ? 1 : 0 }}>
+            <span style={{ ...GridTitleStyle, color: node.thumbhovercolour }}>{node.title}</span>
+          </div>
+        }
+        {node.thumbnail.childImageSharp &&
+          <GatsbyImage image={getImage(node.thumbnail.childImageSharp)} alt={node.title} />
+        }{!node.thumbnail.childImageSharp &&
+          <img style={{ width: "100%" }} src={node.thumbnail.publicURL} alt={node.title} />
+        }
+      </Link>
+      {isMobile &&
         <>
-          <div style={{marginTop: "5px"}}></div>
+          <div style={{ marginTop: "5px" }}></div>
           <span style={mobileGridSubtitleStyle}>{node.title}</span>
         </>
       }
-      </div>}
+    </div>}
   </>
 }
 
-export default function Projekt(props){
-  const {title, category, erikamacht, grafikund, header, werwaswieso, client, content} = props.pageContext;
+export default function Projekt(props) {
+  const { title, category, erikamacht, grafikund, header, werwaswieso, client, content } = props.pageContext;
   const [collapsed, setCollapsed] = useState(true);
   const [height, setHeight] = useState(0);
   const infoRef = useRef(null);
   const isMobile = useIsMobile();
   const recommended = props.data.allMarkdownRemark.edges;
-  useEffect(()=>{
-    if (infoRef && infoRef.current){
-      setHeight(collapsed?0:infoRef.current.scrollHeight)
+  useEffect(() => {
+    if (infoRef && infoRef.current) {
+      setHeight(collapsed ? 0 : infoRef.current.scrollHeight)
     }
   }, [collapsed])
   return (
     <Layout title={grafikund}>
-    <GatsbySeo
-      title={title}
-      description={header}
-    />
+      <GatsbySeo
+        title={title}
+        description={header}
+      />
       <div style={mainContainerStyle}>
         {/* header */}
         <div style={headerContainerStyle}>
@@ -197,16 +197,16 @@ export default function Projekt(props){
         </div>
 
         {/* info box */}
-        <div style={{...infoContainer, maxHeight: height}} ref={infoRef}>
+        <div style={{ ...infoContainer, maxHeight: height }} ref={infoRef}>
           <Fade when={!collapsed}>
-            <div style={{display:"flex", flexDirection:"column"}}>
+            <div style={{ display: "flex", flexDirection: "column" }}>
               <span>{client}</span>
-              {werwaswieso&&<>
+              {werwaswieso && <>
                 <span style={smallHeader}>Wer? Was? Wieso?</span>
                 <p>{werwaswieso}</p>
               </>
               }
-              {erikamacht&&<>
+              {erikamacht && <>
                 <span style={smallHeader}>Das hat Erika gemacht:</span>
                 <p>{erikamacht}</p>
               </>}
@@ -216,68 +216,69 @@ export default function Projekt(props){
 
 
         {/* content */}
-        <div style={contentContainer}>  
-          {content&&content.map((n,i)=>{
-            if (n.type==="coverimageobject") {
-                return (
-                <div style={{marginBottom: "20px"}} key={i}>
-                  <Image image={n.coverimage.childImageSharp} alt={n.alttext} url={n.coverimage.publicURL}/>
-                </div>)
-            } else if (n.type==="portraitimageobject") {
+        <div style={contentContainer}>
+          {content && content.map((n, i) => {
+            if (n.type === "coverimageobject") {
               return (
-              <div style={{marginBottom: "20px"}} key={i}>
-                <Image image={n.portraitimage.childImageSharp} alt={n.alttext} url={n.portraitimage.publicURL}/>
-              </div>)
-            } else if (n.type==="doubleimageobject"){
-              return(
-              <div style={{marginBottom: "20px", display: "flex", justifyContent: "space-between"}} key={i}>
-                <Image 
-                  image={n.doubleimage1.childrenImageSharp[0]} 
-                  alt={n.alttext1} 
-                  style={{width: "calc(50% - 10px)"}}
-                  url={n.doubleimage1.publicURL} />
-                <Image 
-                  image={n.doubleimage2.childrenImageSharp[0]} 
-                  alt={n.alttext1} 
-                  style={{width: "calc(50% - 10px)"}}
-                  url={n.doubleimage2.publicURL} />
-              </div>)
-            } else if (n.type==="youtubelink"){
-              return(
-              <div style={{marginBottom: "20px", display: "flex", justifyContent: "space-between"}} key={i}>
-                <iframe style={{width: "100%", height: "calc(0.5625 * calc(100vw - 40px))",}} src={n.url} title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen />
-              </div>)
-            } else if (n.type==="mp4fileobject"){
-              return(
-              <video controls={false} muted loop playsInline autoPlay style={{width: "100%", marginBottom: "20px",}} key={i}>
-                <source src={"/" + n.mp4file.relativePath} type={"video/mp4"}/>
-              </video>
+                <div style={{ marginBottom: "20px" }} key={i}>
+                  <Image image={n.coverimage.childImageSharp} alt={n.alttext} url={n.coverimage.publicURL} />
+                </div>)
+            } else if (n.type === "portraitimageobject") {
+              return (
+                <div style={{ marginBottom: "20px" }} key={i}>
+                  <Image image={n.portraitimage.childImageSharp} alt={n.alttext} url={n.portraitimage.publicURL} />
+                </div>)
+            } else if (n.type === "doubleimageobject") {
+              return (
+                <div style={{ marginBottom: "20px", display: "flex", justifyContent: "space-between" }} key={i}>
+                  <Image
+                    image={n.doubleimage1.childrenImageSharp[0]}
+                    alt={n.alttext1}
+                    style={{ width: "calc(50% - 10px)" }}
+                    url={n.doubleimage1.publicURL} />
+                  <Image
+                    image={n.doubleimage2.childrenImageSharp[0]}
+                    alt={n.alttext1}
+                    style={{ width: "calc(50% - 10px)" }}
+                    url={n.doubleimage2.publicURL} />
+                </div>)
+            } else if (n.type === "youtubelink") {
+              return (
+                <div style={{ marginBottom: "20px", display: "flex", justifyContent: "space-between" }} key={i}>
+                  <iframe style={{ width: "100%", height: "calc(0.5625 * calc(100vw - 40px))", }} src={n.url} title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen />
+                </div>)
+            } else if (n.type === "mp4fileobject") {
+              return (
+                <video controls={false} muted loop playsInline autoPlay style={{ width: "100%", marginBottom: "20px", }} key={i}>
+                  <source src={"/" + n.mp4file.relativePath} type={"video/mp4"} />
+                </video>
               )
-            } else if (n.type==="image-video"){
-              return(
-                <div style={{display: "flex", marginBottom: "20px", justifyContent: "space-between", 
-                  flexDirection: n.image_video_left?"row":"row-reverse"
+            } else if (n.type === "image-video") {
+              return (
+                <div style={{
+                  display: "flex", marginBottom: "20px", justifyContent: "space-between",
+                  flexDirection: n.image_video_left ? "row" : "row-reverse"
                 }} key={i}>
-                  <Image 
-                    image={n.image_video_imageobject.image_video_image.childImageSharp} 
-                    alt={n.alttext1} 
-                    style={{width: "calc(50% - 10px)"}}
+                  <Image
+                    image={n.image_video_imageobject.image_video_image.childImageSharp}
+                    alt={n.alttext1}
+                    style={{ width: "calc(50% - 10px)" }}
                     url={n.image_video_imageobject.image_video_image.publicURL} />
-                  <video controls={false} muted loop playsInline autoPlay style={{width: "calc(50% - 10px)"}}>
-                    <source src={"/"+n.image_video_mp4fileobject.image_video_mp4file.relativePath} type={"video/mp4"}/>
+                  <video controls={false} muted loop playsInline autoPlay style={{ width: "calc(50% - 10px)" }}>
+                    <source src={"/" + n.image_video_mp4fileobject.image_video_mp4file.relativePath} type={"video/mp4"} />
                   </video>
                 </div>
               )
-            } else if (n.type==="video-video"){
-              return(
-              <div style={{display: "flex", marginBottom: "20px", justifyContent: "space-between" }} key={i}>
-                <video controls={false} muted loop playsInline autoPlay style={{width: "calc(50% - 10px)"}}>
-                  <source src={"/"+n.video_video_1.mp4filevv1.relativePath} type={"video/mp4"}/>
-                </video>
-                <video controls={false} muted loop playsInline autoPlay style={{width: "calc(50% - 10px)"}}>
-                  <source src={"/"+n.video_video_2.mp4filevv2.relativePath} type={"video/mp4"}/>
-                </video>
-              </div>
+            } else if (n.type === "video-video") {
+              return (
+                <div style={{ display: "flex", marginBottom: "20px", justifyContent: "space-between" }} key={i}>
+                  <video controls={false} muted loop playsInline autoPlay style={{ width: "calc(50% - 10px)" }}>
+                    <source src={"/" + n.video_video_1.mp4filevv1.relativePath} type={"video/mp4"} />
+                  </video>
+                  <video controls={false} muted loop playsInline autoPlay style={{ width: "calc(50% - 10px)" }}>
+                    <source src={"/" + n.video_video_2.mp4filevv2.relativePath} type={"video/mp4"} />
+                  </video>
+                </div>
               )
             } else {
               return <></>
@@ -286,30 +287,30 @@ export default function Projekt(props){
         </div>
 
         {/* recommended further content*/}
-        <div style={{...infoContainer, maxHeight: "", marginBottom: "20px"}}>
+        <div style={{ ...infoContainer, maxHeight: "", marginBottom: "20px" }}>
           <Fade>
-            <div style={{display:"flex", flexDirection:"column"}}>
-              <span style={{fontFamily: "ZIGZAG"}}>{"Ähnliche Projekte"}</span>
+            <div style={{ display: "flex", flexDirection: "column" }}>
+              <span style={{ fontFamily: "ZIGZAG" }}>{"Ähnliche Projekte"}</span>
             </div>
           </Fade>
         </div>
-        <div style={isMobile?GridContainerMobileStyle:GridContainerStyle}> 
+        <div style={isMobile ? GridContainerMobileStyle : GridContainerStyle}>
           {recommended.filter(
             node => (node.node.frontmatter.category === category || category === "Alle") && node.node.frontmatter.title !== title
-          ).slice(0,8)
+          ).slice(0, 8)
             .map(value => ({ value, sort: Math.random() }))
             .sort((a, b) => a.sort - b.sort)
             .map(({ value }) => value)
-          .map((node,i)=>{
-            node.node.frontmatter.bightumbnail = false
-            return <GridElement node={node.node.frontmatter} slug={node.node.fields.slug} key={i} isMobile={isMobile} minigrid={true}/>
-          })}
+            .map((node, i) => {
+              node.node.frontmatter.bightumbnail = false
+              return <GridElement node={node.node.frontmatter} slug={node.node.fields.slug} key={i} isMobile={isMobile} minigrid={true} />
+            })}
         </div>
 
         <Link to="/was">
-          <RoundButton content="zur Übersicht" collapsed={true} setCollapsed={()=>{}} />
+          <RoundButton content="zur Übersicht" collapsed={true} setCollapsed={() => { }} />
         </Link>
-        <div style={{marginBottom: "100px"}}></div>
+        <div style={{ marginBottom: "100px" }}></div>
 
       </div>
     </Layout>
