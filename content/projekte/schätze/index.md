@@ -68,4 +68,9 @@ content:
   - type: coverimageobject
     alttext: Raumansicht Tauschlingen
     coverimage: tauschlingen.jpg
+  - type: doubleimageobject
+    alttext1: Werbung in Tauschlingen
+    alttext2: Einkaufen in Tauschlingen
+    doubleimage1: tauschlingenwerbung.jpg
+    doubleimage2: einkaufenintauschlingen.jpg
 ---
