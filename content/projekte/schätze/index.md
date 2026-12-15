@@ -28,4 +28,11 @@ content:
   - type: coverimageobject
     alttext: Introtext mit Maskottchen Goldstück
     coverimage: 261102_schaetze059.jpg
+  - type: image-video
+    image-video-left: true
+    image-video-imageobject:
+      alttext: Kind blickt ins Diorama
+      image-video-image: diorama.jpg
+    image-video-mp4fileobject:
+      image-video-mp4file: diorama.mp4
 ---
