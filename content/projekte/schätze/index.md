@@ -25,6 +25,8 @@ erikamacht: "Von den ersten Ideen bis zu den fertigen Mitmachangeboten – Erika
   grafische Erscheinungsbild stammt von Erika – von der Schätzekarte bis hin zu
   den begleitenden Werbemitteln. "
 content:
+  - type: youtubelink
+    url: https://youtu.be/FrbgcsEn4_c?si=S9jPSAEz7eBXhUu7
   - type: coverimageobject
     alttext: Introtext mit Maskottchen Goldstück
     coverimage: 261102_schaetze059.jpg
