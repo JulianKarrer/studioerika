@@ -26,9 +26,7 @@ erikamacht: "Von den ersten Ideen bis zu den fertigen Mitmachangeboten – Erika
   den begleitenden Werbemitteln. "
 content:
   - type: youtubelink
-    url: html
-      <iframe   width="560"   height="315"   src="https://www.youtube.com/embed/FrbgcsEn4_c"   referrerpolicy="strict-origin-when-cross-origin"   allowfullscreen>
-      </iframe>
+    url: https://www.youtube.com/embed/FrbgcsEn4_c
   - type: coverimageobject
     alttext: Introtext mit Maskottchen Goldstück
     coverimage: 261102_schaetze059.jpg
