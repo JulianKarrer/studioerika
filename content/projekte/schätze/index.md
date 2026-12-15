@@ -57,4 +57,7 @@ content:
       image-video-image: aldi4941.jpg
     image-video-mp4fileobject:
       image-video-mp4file: wortschatz.mp4
+  - type: coverimageobject
+    alttext: In der Flimmerhöhle gibt es funkelnde Schätze
+    coverimage: flimmerhoehle.jpg
 ---
