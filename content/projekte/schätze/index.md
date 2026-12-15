@@ -111,4 +111,7 @@ content:
     alttext2: Ein kluger Oktopus wohnt in der Vielarmbucht
     doubleimage1: vielarmbucht.jpg
     doubleimage2: dankekrake.jpg
+  - type: coverimageobject
+    alttext: Kuscheln mit dem Oktopus
+    coverimage: aldi6615.jpg
 ---
