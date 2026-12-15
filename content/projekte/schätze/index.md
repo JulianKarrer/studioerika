@@ -47,4 +47,7 @@ content:
       image-video-image: praegezangeschaetzekarte.jpg
     image-video-mp4fileobject:
       image-video-mp4file: schaetzekarte.mp4
+  - type: coverimageobject
+    alttext: Raumansicht Küste der Kostbarkeiten
+    coverimage: aldi4821.jpg
 ---
