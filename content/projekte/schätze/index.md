@@ -65,4 +65,7 @@ content:
     alttext2: Interaktive Station in der Flimmerhöhle
     doubleimage1: 261102_schaetze069.jpg
     doubleimage2: aldi5015.jpg
+  - type: coverimageobject
+    alttext: Raumansicht Tauschlingen
+    coverimage: tauschlingen.jpg
 ---
