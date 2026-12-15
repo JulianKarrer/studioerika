@@ -98,4 +98,9 @@ content:
     alttext2: Betrachten von Exponaten
     doubleimage1: aldi7543.jpg
     doubleimage2: aldi6923.jpg
+  - type: doubleimageobject
+    alttext1: Wippen im Wippwappwald
+    alttext2: Raumansicht Moosduftsumpf
+    doubleimage1: wippe.jpg
+    doubleimage2: aldi4797.jpg
 ---
