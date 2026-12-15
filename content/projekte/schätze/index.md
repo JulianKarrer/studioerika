@@ -103,4 +103,12 @@ content:
     alttext2: Raumansicht Moosduftsumpf
     doubleimage1: wippe.jpg
     doubleimage2: aldi4797.jpg
+  - type: coverimageobject
+    alttext: Ein Puzzlespiel auf Zeit
+    coverimage: aldi6762.jpg
+  - type: doubleimageobject
+    alttext1: Schattenspiel in der Vielarmbucht
+    alttext2: Ein kluger Oktopus wohnt in der Vielarmbucht
+    doubleimage1: vielarmbucht.jpg
+    doubleimage2: dankekrake.jpg
 ---
