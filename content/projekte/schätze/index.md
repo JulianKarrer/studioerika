@@ -26,7 +26,12 @@ erikamacht: "Von den ersten Ideen bis zu den fertigen Mitmachangeboten – Erika
   den begleitenden Werbemitteln. "
 content:
   - type: youtubelink
-    url: https://youtu.be/FrbgcsEn4_c?si=S9jPSAEz7eBXhUu7
+    url: <iframe width="560" height="315"
+      src="https://www.youtube.com/embed/FrbgcsEn4_c?si=xgbaLNziS2bcojzP"
+      title="YouTube video player" frameborder="0" allow="accelerometer;
+      autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;
+      web-share" referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen></iframe>
   - type: coverimageobject
     alttext: Introtext mit Maskottchen Goldstück
     coverimage: 261102_schaetze059.jpg
@@ -83,4 +88,9 @@ content:
   - type: coverimageobject
     alttext: Raumansicht Schloss Wunderstein
     coverimage: schlosswunderstein.jpg
+  - type: doubleimageobject
+    alttext1: Malstation in Schloss Wunderstein
+    alttext2: Malstation
+    doubleimage1: schlosswunderstein_malstation.jpg
+    doubleimage2: malstation.jpg
 ---
