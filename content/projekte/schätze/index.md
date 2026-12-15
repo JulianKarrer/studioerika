@@ -40,4 +40,11 @@ content:
   - type: coverimageobject
     alttext: Raumansicht Ausstellung
     coverimage: 261102_schaetze044.jpg
+  - type: image-video
+    image-video-left: false
+    image-video-imageobject:
+      alttext: Mit einer Prägezange können Kinder Motive in die Schätzekarte prägen
+      image-video-image: praegezangeschaetzekarte.jpg
+    image-video-mp4fileobject:
+      image-video-mp4file: schaetzekarte.mp4
 ---
